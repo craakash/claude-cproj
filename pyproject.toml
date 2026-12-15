@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-cproj"
+version = "0.1.0"
+description = "Find and open your Claude Code projects by name or description, and keep the project name in the status line."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "craakash"}]
+keywords = ["claude", "claude-code", "cli", "projects", "statusline"]
+classifiers = [
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+cproj = "cproj.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/craakash/claude-cproj"
+
+[tool.setuptools.packages.find]
+where = ["src"]
